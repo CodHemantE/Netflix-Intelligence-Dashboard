@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+numpy
+streamlit
+redis
+requests
+kagglehub
+plotly
+scipy

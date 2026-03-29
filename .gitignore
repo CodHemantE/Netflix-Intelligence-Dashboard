@@ -1,0 +1,25 @@
+# Python environments
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Datasets and Models (Ignored due to large file sizes)
+data/raw/
+data/processed/
+models/
+*.tsv
+*.npz
+*.csv
+
+# Logs and Debug outputs
+*.log
+*_log.txt
+*_out*.txt
+all_genres_dump.txt
+debug*.py
+test_out.txt
